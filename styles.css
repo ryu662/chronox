@@ -119,6 +119,10 @@ main {
   letter-spacing: 0.02em;
   border: 1px solid transparent;
   cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   transition: transform 0.2s ease, box-shadow 0.3s ease, border 0.3s ease;
 }
 
